@@ -86,78 +86,58 @@ const palak = {
 
 ### OrbitPro.ai / GO-MED
 
-> AI-powered Medical Education Platform
+• Designed and developed agentic AI workflows for automated content generation and validation.
 
-• Developed responsive React interfaces.
+• Processed and transformed unstructured medical content into standardized JSON schemas.
 
-• Built reusable UI components.
+• Integrated multiple AI models and APIs to automate complex content processing tasks.
 
-• Improved dashboard performance and usability.
+• Integrated OCR, embeddings, and LLM-based processing to automate large-scale medical content workflows.
 
-• Worked with AI-generated medical education workflows.
+• Improved pipeline accuracy through automated validation, schema enforcement, and quality checks.
 
-• Collaborated on scalable frontend architecture.
+---
+# 🚀 Featured Projects
+
+## 📚 Better With Books
+### AI-Powered Book Discovery & Virtual Library
+
+An immersive digital library that combines AI-driven recommendations with cinematic animations to transform the book discovery experience.
+
+**✨ Features**
+- 🤖 Personalized book recommendations powered by Gemini AI
+- 📚 Interactive virtual bookshelf with smooth GSAP animations
+- 🔎 Smart book search using Google Books API
+- ❤️ Reading list & favorites management
+- ⚡ Optimized rendering for a fluid user experience
+
+**🛠 Tech Stack**
+
+`React` • `Node.js` • `Gemini AI` • `Google Books API` • `GSAP`
 
 ---
 
-# ⭐ Featured Projects
+## 🗓️ Planify
+### Smart Productivity & Goal Management Platform
 
-## 🎨 StyleMyTee
+A full-stack productivity platform that helps users organize tasks, visualize goals, and stay on track through an intuitive and responsive interface.
 
-Interactive 3D product customization platform.
+**✨ Features**
+- ✅ Task & project management
+- 📅 Interactive calendar and scheduling
+- 📈 Goal tracking with progress analytics
+- 🖼️ Cloud-based media uploads for visual goals
+- 🔒 Secure authentication and RESTful backend
 
-**Tech**
+**🛠 Tech Stack**
 
-- React
-- React Three Fiber
-- Three.js
-- Tailwind CSS
-
----
-
-## 💪 FitVibez
-
-Fitness platform focused on clean UI and responsive design.
-
-**Features**
-
-- Authentication
-- Workout Management
-- Responsive Interface
+`MongoDB` • `Express.js` • `React` • `Node.js` • `Cloudinary` • `REST APIs`
 
 ---
 
 ## 🌐 Portfolio Website
 
 Modern developer portfolio showcasing projects and experience.
-
----
-
-# 📈 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&hide_border=true"/>
 
 ---
 
@@ -173,11 +153,10 @@ Modern developer portfolio showcasing projects and experience.
 
 # 🎯 Current Focus
 
-- 🚀 Building production-ready applications
-- 🧠 Learning AI Engineering
-- 📚 Improving DSA
-- ⚙️ Exploring scalable architectures
-- 🌱 Contributing to Open Source
+- 🚀 Building AI and python based pipelines to automate my work
+- 🧠 Learning Agentic AI
+- 📚 Improving DSA 
+- ⚙️ Exploring new technologies
 
 ---
 
@@ -185,29 +164,19 @@ Modern developer portfolio showcasing projects and experience.
 
 <p>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/palakgupta5412">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/palakgupta5412">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:palakgupta425@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail">
 </a>
 
-<a href="https://YOUR_PORTFOLIO">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge">
-</a>
-
 </p>
-
----
-
-# 💡 Philosophy
-
-> *"Great software isn't just written. It's designed, refined, and continuously improved."*
 
 ---
 
