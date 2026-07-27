@@ -6,13 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=1000&color=4F8CC9&center=true&vCenter=true&width=650&lines=Building+beautiful+web+experiences;Exploring+AI+and+Product+Engineering;React+%7C+TypeScript+%7C+Java;Always+learning+something+new." />
 
-<p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge">
-</p>
-
 </div>
 
 ---
@@ -21,7 +14,7 @@
 
 ```js
 const palak = {
-    role: "Frontend Developer",
+    role: "AI Developer with Frontend Development Skills",
     education: "B.Tech Information Technology",
     location: "India",
     currentlyWorkingOn: "AI-powered Healthcare Platform",
@@ -29,12 +22,12 @@ const palak = {
         "Frontend",
         "Artificial Intelligence",
         "Product Engineering",
-        "System Design"
+        "Building Agent"
     ],
     currentlyLearning: [
-        "Next.js",
-        "Machine Learning",
-        "Backend Development"
+        "Langraph",
+        "AI",
+        "Agents"
     ],
     hobbies: [
         "Reading Fiction",
@@ -82,7 +75,7 @@ const palak = {
 
 # 💼 Experience
 
-## Frontend Developer
+## AI Developer
 
 ### OrbitPro.ai / GO-MED
 
@@ -132,22 +125,6 @@ A full-stack productivity platform that helps users organize tasks, visualize go
 **🛠 Tech Stack**
 
 `MongoDB` • `Express.js` • `React` • `Node.js` • `Cloudinary` • `REST APIs`
-
----
-
-## 🌐 Portfolio Website
-
-Modern developer portfolio showcasing projects and experience.
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=flat&margin-w=15"/>
-
-</p>
 
 ---
 
